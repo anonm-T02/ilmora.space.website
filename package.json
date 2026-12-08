@@ -1,0 +1,12 @@
+{
+  "name": "ilmora-bot-draft-validator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/draft-validator.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
