@@ -29,6 +29,10 @@ The included configuration mirrors the extracted staging validator's preview lim
 
 ## Project status
 
-Early public component. No download, dependency or external contributor metrics have been verified. License terms have not yet been selected; public visibility alone does not grant an open-source license.
+Early public component. No download, dependency or external contributor metrics have been verified. The code in this repository is available under the [MIT License](LICENSE).
+
+## License
+
+MIT. This license covers the software and associated documentation published in this repository, not separate private ILMORA platform code or the hosted service.
 
 Website: https://ilmora.space
